@@ -1,0 +1,128 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px; /* important for small screens */
+    flex-direction: row;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+    font-size: clamp(22px, 4vw, 32px);
+}
+
+/* Card */
+
+/* Upload Form */
+.upload-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* File Input */
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #4e73df;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #2e59d9;
+    transform: scale(1.03);
+}
+
+/* File List */
+ul {
+    list-style: none;
+    max-height: 300px;
+    overflow-y: auto; /* prevents overflow */
+}
+
+/* File Items */
+li {
+    background: #f8f9fc;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap; /* critical for small screens */
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li a {
+    text-decoration: none;
+    color: #4e73df;
+    font-weight: 500;
+    word-break: break-word; /* long file names won't break layout */
+    flex: 1;
+}
+
+/* Delete Button */
+.dellBtn {
+    background: #e74a3b;
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 20px;
+    width: auto;
+}
+
+.dellBtn:hover {
+    background: #c0392b;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 480px) {
+    .card {
+        padding: 18px;
+    }
+
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dellBtn {
+        width: 100%;
+    }
+}
+
+/* Put this at the end of your CSS file */
+*[class*="WiFi File Share"] {
+  writing-mode: horizontal-tb !important;
+  transform: rotate(0deg) !important;
+  flex-direction: row !important;
+  display: flex !important;
+  align-items: center !important;
+}
